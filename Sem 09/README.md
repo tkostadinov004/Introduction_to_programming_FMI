@@ -7,8 +7,7 @@ unsigned n, m;
 cin >> n >> m;
 
 int** matrix = new int*[n];
-for (unsigned i = 0; i < n; i++)
-{
+for (unsigned i = 0; i < n; i++) {
     matrix[i] = new int[m];
 }
 ```
@@ -18,32 +17,30 @@ unsigned n;
 cin >> n;
 
 int** matrix = new int*[n];
-for (unsigned i = 0; i < n; i++)
-{
+for (unsigned i = 0; i < n; i++) {
     matrix[i] = new int[i + 1];
 }
 ```
 Триене на динамични матрици:
 ```c++
-void freeMemory(int** matrix, unsigned rows)
-{
-    for (unsigned i = 0; i < rows; i++)
-    {
+void freeMemory(int** matrix, unsigned rows) {
+    for (unsigned i = 0; i < rows; i++) {
         delete[] matrix[i];
     }
     delete[] matrix;
 }
 
-unsigned n, m;
-cin >> n >> m;
+int main() {
+    unsigned n, m;
+    cin >> n >> m;
 
-int** matrix = new int*[n];
-for (unsigned i = 0; i < n; i++)
-{
-    matrix[i] = new int[m];
+    int** matrix = new int*[n];
+    for (unsigned i = 0; i < n; i++) {
+        matrix[i] = new int[m];
+    }
+
+    freeMemory(matrix, rows);
 }
-
-freeMemory(matrix, rows);
 ```
 
 ## Задачи
