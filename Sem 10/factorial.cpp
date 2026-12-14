@@ -17,14 +17,6 @@ unsigned factorial_rec(unsigned n) {
 	return n * factorial_rec(n - 1);
 }
 
-unsigned factorial_tail(unsigned n, unsigned result) {
-	if (n <= 1) {
-		return result;
-	}
-
-	return factorial_tail(n - 1, result * n);
-}
-
 int main() {
 	std::cout << factorial_tail(5, 1);
 }
